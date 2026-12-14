@@ -1,10 +1,15 @@
 {
- "version": 1791799605,
+ "version": 1797267234,
  "voices": {
   "uk_male": {
    "label": "British \u00b7 Male",
    "name": "Daniel",
-   "count": 583
+   "count": 584
+  },
+  "uk_female": {
+   "label": "British \u00b7 Female",
+   "name": "Grace",
+   "count": 584
   }
  }
 }
